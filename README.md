@@ -1,9 +1,4 @@
-I like turning repetitive technical workflows into simple and usable tools.
-My background is mainly in mechanical design, equipment development, and workflow integration.
-Recently, I have also been exploring AI tools, automation workflows, and API-based applications.
-Currently studying cryptocurrency API integration and order execution logic.
+I build practical systems that simplify repetitive technical workflows. My background is in mechanical design, equipment development, and workflow integration, with a focus on CAD automation, digital manufacturing, API-driven tools, and local-first AI systems. Through projects like PHINIX, I am also exploring companion architecture, embodied AI, and future cognition systems that may extend into robotics. Currently studying cryptocurrency API integration and order execution logic.
 
-專注在 CAD 工作流程、自動化工具、以及數位製造相關的實用專案。
-我喜歡把重複又麻煩的技術流程，整理成簡單、實用的小工具。
-背景主要在機械設計、設備開發與流程整合，近年也持續接觸 AI 工具、自動化流程與 API 應用。
-目前正在研究虛擬貨幣 API 串接與下單邏輯。
+GitHub 精簡中文版
+我主要做把重複技術流程簡化成實用系統的專案。背景在機械設計、設備開發與流程整合，關注 CAD 自動化、數位製造、API 工具與本地主權 AI 系統。透過 PHINIX，我也持續探索 companion architecture、具身 AI，以及未來可能延展到機器人的 cognition system。目前正在研究虛擬貨幣 API 串接與下單邏輯。
