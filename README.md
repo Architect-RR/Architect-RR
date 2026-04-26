@@ -1,7 +1,3 @@
-Final version
-
-Building practical tools for CAD workflows, automation, and digital making.
-
 I like turning repetitive technical workflows into simple and usable tools.
 My background is mainly in mechanical design, equipment development, and workflow integration.
 Recently, I have also been exploring AI tools, automation workflows, and API-based applications.
